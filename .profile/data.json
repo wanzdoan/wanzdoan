@@ -1,6 +1,6 @@
 {
- "key": "e68cee6c",
- "stars": 6,
+ "key": "618bcfcc",
+ "stars": 7,
  "contributions": 42,
  "repos": 14,
  "followers": 1,
@@ -167,7 +167,7 @@
    "url": "https://github.com/wanzdoan/LocketGoldLSPosed",
    "text": "LSPosed module that unlocks Locket Gold features (app icons, widget frames, camera themes, gold badge) via structural Hermes bytecode patching",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Java",
    "topics": []
   },
