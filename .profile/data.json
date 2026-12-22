@@ -1,8 +1,8 @@
 {
- "key": "2a2d6587",
+ "key": "3fde6259",
  "stars": 7,
- "contributions": 42,
- "repos": 14,
+ "contributions": 45,
+ "repos": 15,
  "followers": 1,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "JavaScript",
-   1058676
+   1059984
   ],
   [
    "C++",
@@ -30,8 +30,8 @@
    55123
   ],
   [
-   "TypeScript",
-   13523
+   "CSS",
+   17106
   ]
  ],
  "days": [
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 22,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 4
  },
  "pins": [],
@@ -162,6 +162,15 @@
    "fork": false,
    "stars": 1,
    "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "bth4-trang-ca-nhan",
+   "url": "https://github.com/wanzdoan/bth4-trang-ca-nhan",
+   "text": "Trang cá nhân Hà Văn Đoàn - Bài thực hành 4",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   },
   {
