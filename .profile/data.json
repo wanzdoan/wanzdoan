@@ -1,6 +1,6 @@
 {
- "key": "3b88037c",
- "stars": 7,
+ "key": "c67a42c",
+ "stars": 8,
  "contributions": 45,
  "repos": 15,
  "followers": 1,
@@ -146,21 +146,21 @@
  "pins": [],
  "all": [
   {
+   "name": "LocketGoldLSPosed",
+   "url": "https://github.com/wanzdoan/LocketGoldLSPosed",
+   "text": "LSPosed module that unlocks Locket Gold features (app icons, widget frames, camera themes, gold badge) via structural Hermes bytecode patching",
+   "fork": false,
+   "stars": 4,
+   "language": "Java",
+   "topics": []
+  },
+  {
    "name": "AOV",
    "url": "https://github.com/wanzdoan/AOV",
    "text": "AOV Zygisk module with First Frost ImGui interface and persistent settings",
    "fork": false,
    "stars": 3,
    "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "LocketGoldLSPosed",
-   "url": "https://github.com/wanzdoan/LocketGoldLSPosed",
-   "text": "LSPosed module that unlocks Locket Gold features (app icons, widget frames, camera themes, gold badge) via structural Hermes bytecode patching",
-   "fork": false,
-   "stars": 3,
-   "language": "Java",
    "topics": []
   },
   {
