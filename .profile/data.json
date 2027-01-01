@@ -1,8 +1,8 @@
 {
- "key": "c1676309",
- "stars": 8,
- "contributions": 48,
- "repos": 17,
+ "key": "1ae5a536",
+ "stars": 10,
+ "contributions": 49,
+ "repos": 16,
  "followers": 1,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "JavaScript",
-   1059984
+   1058676
   ],
   [
    "C++",
@@ -23,7 +23,7 @@
   ],
   [
    "Rust",
-   85411
+   170659
   ],
   [
    "C#",
@@ -84,7 +84,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 22,
     "today": false
    },
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 6,
     "day": 1,
     "today": true
    },
@@ -168,6 +168,15 @@
    "topics": []
   },
   {
+   "name": "quota-usage",
+   "url": "https://github.com/wanzdoan/quota-usage",
+   "text": "Ultra-lightweight native Windows taskbar monitor for Antigravity, Codex, and Claude Code 5h/7d quotas — pure Rust, 5 styles, 100% local.",
+   "fork": false,
+   "stars": 2,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "UnlockBL-Turbo5Max-HyperOS4",
    "url": "https://github.com/wanzdoan/UnlockBL-Turbo5Max-HyperOS4",
    "text": "Vietnamese HyperOS bootloader tool with GhostKey temproot workflow",
@@ -177,30 +186,12 @@
    "topics": []
   },
   {
-   "name": "quota-usage",
-   "url": "https://github.com/wanzdoan/quota-usage",
-   "text": "Ultra-lightweight native Windows taskbar monitor for Antigravity (Gemini) and Codex 5h/7d quotas, written in pure Rust.",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
    "name": "Argus",
    "url": "https://github.com/wanzdoan/Argus",
    "text": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
    "fork": true,
    "stars": 0,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "bth4-trang-ca-nhan",
-   "url": "https://github.com/wanzdoan/bth4-trang-ca-nhan",
-   "text": "Trang cá nhân Hà Văn Đoàn - Bài thực hành 4",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
    "topics": []
   },
   {
